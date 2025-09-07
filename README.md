@@ -69,19 +69,19 @@ npm run preview
 ## 📸 Screenshots
 
 ### 🏠 Home Page
-![Home Page](./screenshots/Home.png)
+![Home Page](./Screenshot/Home.png)
 
 ### 👩‍🏫 Mentors Directory
-![Mentors](./screenshots/Menter.png)
+![Mentors](./Screenshot/Menter.png)
 
 ### 📊 Dashboard
-![Dashboard](./screenshots/Dashboard.png)
+![Dashboard](./Screenshot/Dashboard.png)
 
 ### 🎓 Skills Module
-![Skills](./screenshots/Skill.png)
+![Skills](./Screenshot/Skill.png)
 
 ### 📩 Contact Page
-![Contact](./screenshots/Contact.png)
+![Contact](./Screenshot/Contact.png)
 
 ---
 
